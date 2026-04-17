@@ -1,0 +1,352 @@
+/* ================================= */
+/* RESET */
+/* ================================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================================= */
+/* BODY */
+/* ================================= */
+
+body{
+background:#f1f5f9;
+color:#1e293b;
+}
+
+/* ================================= */
+/* SIDEBAR */
+/* ================================= */
+
+.sidebar{
+
+position:fixed;
+left:0;
+top:0;
+
+width:250px;
+height:100vh;
+
+background:linear-gradient(180deg,#0f172a,#1e293b);
+
+color:white;
+
+padding:20px 15px;
+
+overflow-y:auto;
+
+box-shadow:4px 0 18px rgba(0,0,0,0.25);
+
+transition:width 0.3s ease;
+
+}
+
+/* SIDEBAR RECOLHIDA */
+
+.sidebar.collapsed{
+
+width:70px;
+
+}
+
+/* SCROLL */
+
+.sidebar::-webkit-scrollbar{
+width:6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb{
+background:#334155;
+border-radius:10px;
+}
+
+/* LOGO */
+
+.logo{
+
+font-size:20px;
+margin-bottom:30px;
+text-align:center;
+
+}
+
+/* MENU */
+
+.menu{
+display:flex;
+flex-direction:column;
+}
+
+/* ITEM */
+
+.menu-item{
+
+display:flex;
+align-items:center;
+
+gap:12px;
+
+color:#e2e8f0;
+
+text-decoration:none;
+
+padding:10px 12px;
+
+margin-bottom:6px;
+
+border-radius:8px;
+
+transition:all 0.25s ease;
+
+font-size:14px;
+
+}
+
+/* HOVER */
+
+.menu-item:hover{
+
+background:#334155;
+
+transform:translateX(4px);
+
+}
+
+/* ÍCONE */
+
+.icon{
+
+font-size:18px;
+width:22px;
+text-align:center;
+
+}
+
+/* TEXTO */
+
+.text{
+
+transition:opacity 0.2s;
+
+}
+
+/* MENU RECOLHIDO */
+
+.sidebar.collapsed .text{
+
+opacity:0;
+pointer-events:none;
+
+}
+
+/* TÍTULO DAS SEÇÕES */
+
+.menu-title{
+
+display:block;
+
+font-size:11px;
+
+text-transform:uppercase;
+
+margin:18px 10px 8px;
+
+color:#94a3b8;
+
+letter-spacing:1px;
+
+}
+
+/* HR */
+
+.sidebar hr{
+
+border:none;
+
+border-top:1px solid rgba(255,255,255,0.08);
+
+margin:16px 0;
+
+}
+
+/* ================================= */
+/* MAIN */
+/* ================================= */
+
+.main{
+
+margin-left:250px;
+
+min-height:100vh;
+
+transition:margin-left 0.3s ease;
+
+}
+
+/* MAIN QUANDO SIDEBAR FECHADA */
+
+.main.collapsed{
+
+margin-left:70px;
+
+}
+
+/* ================================= */
+/* HEADER */
+/* ================================= */
+
+.header{
+
+background:white;
+
+padding:20px 30px;
+
+box-shadow:0 2px 10px rgba(0,0,0,0.06);
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+}
+
+/* BOTÃO MENU */
+
+.toggle-menu{
+
+font-size:22px;
+
+cursor:pointer;
+
+padding:5px 10px;
+
+border-radius:6px;
+
+transition:background 0.2s;
+
+}
+
+.toggle-menu:hover{
+
+background:#f1f5f9;
+
+}
+
+/* ================================= */
+/* CONTENT */
+/* ================================= */
+
+.content{
+
+padding:40px;
+
+}
+
+/* ================================= */
+/* CARDS */
+/* ================================= */
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:20px;
+
+margin-top:30px;
+
+}
+
+/* CARD */
+
+.card{
+
+background:white;
+
+padding:22px;
+
+border-radius:12px;
+
+box-shadow:0 4px 15px rgba(0,0,0,0.08);
+
+transition:all 0.25s;
+
+}
+
+.card:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 8px 25px rgba(0,0,0,0.12);
+
+}
+
+.card h3{
+
+font-size:14px;
+
+color:#64748b;
+
+margin-bottom:6px;
+
+}
+
+.card p{
+
+font-size:26px;
+
+font-weight:bold;
+
+color:#0284c7;
+
+}
+
+/* ================================= */
+/* GRAFICO */
+/* ================================= */
+
+.grafico{
+
+margin-top:40px;
+
+background:white;
+
+padding:30px;
+
+border-radius:14px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+}
+
+/* ================================= */
+/* RESPONSIVO */
+/* ================================= */
+
+@media(max-width:900px){
+
+.sidebar{
+
+width:210px;
+
+}
+
+.main{
+
+margin-left:210px;
+
+}
+
+.content{
+
+padding:25px;
+
+}
+
+}
